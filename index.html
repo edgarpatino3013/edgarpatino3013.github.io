@@ -1,13 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- No-flash theme bootstrap: runs before paint to avoid a light flash.
+         Saved preference wins; otherwise follow the OS setting; default dark. -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('theme');
+          var prefersLight =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: light)').matches;
+          var theme = saved ? saved : prefersLight ? 'light' : 'dark';
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+
+    <!-- Primary meta -->
+    <title>Edgar Patino — Software Engineer</title>
+    <meta
+      name="description"
+      content="Edgar Patino is a full-stack software engineer building modern, interactive web applications. Explore projects, skills, and experience."
+    />
+    <meta name="author" content="Edgar Patino" />
+    <meta name="theme-color" content="#090b10" />
+    <link rel="canonical" href="https://edgarpatino3013.github.io/" />
+
+    <!-- Icons / manifest -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Edgar Patino — Software Engineer" />
+    <meta
+      property="og:description"
+      content="Full-stack software engineer building modern, interactive web applications."
+    />
+    <meta property="og:url" content="https://edgarpatino3013.github.io/" />
+    <meta property="og:image" content="https://edgarpatino3013.github.io/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Edgar Patino — Software Engineer" />
+    <meta
+      name="twitter:description"
+      content="Full-stack software engineer building modern, interactive web applications."
+    />
+    <meta name="twitter:image" content="https://edgarpatino3013.github.io/og-image.png" />
+
+    <!-- Structured data: Person -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Edgar Patino",
+        "url": "https://edgarpatino3013.github.io/",
+        "jobTitle": "Software Engineer",
+        "alumniOf": "University of Southern California",
+        "sameAs": ["https://github.com/edgarpatino3013"]
+      }
+    </script>
+  </head>
+  <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
-</body>
+  </body>
 </html>
-
