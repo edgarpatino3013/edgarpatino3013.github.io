@@ -1,84 +1,58 @@
-import React from "react";
+import Section from './Section';
+import Reveal from './Reveal';
+
+const Accent = ({ children }) => (
+  <span className="font-semibold text-content">{children}</span>
+);
 
 const AboutSection = () => {
   return (
-    <section className="bg-gray-900 text-white py-20 px-6 md:px-20">
-      <div className="max-w-5xl mx-auto text-center">
-        {/* Title */}
-        <h2 className="text-3xl font-bold text-blue-400 mb-4 flex items-center justify-center gap-2">
-          👋 A Little About Me
-        </h2>
+    <Section id="about" eyebrow="Get to know me" title="A Little About Me">
+      <div className="mx-auto max-w-3xl space-y-10 text-center">
+        <Reveal>
+          <p className="text-lg leading-relaxed text-muted">
+            Hello! My name is <Accent>Edgar Patino</Accent>, a first-gen Latino from NYC and
+            a graduate of <Accent>USC 🎓✌🏽</Accent>. I started off studying{' '}
+            <Accent>Business Administration</Accent>, but my love for the{' '}
+            <Accent>problem-solving</Accent> aspect of coding led me to add{' '}
+            <Accent>Computer Science</Accent> to my degree. That blend of skills helped me
+            launch my career as a <Accent>full-stack software engineer</Accent> — today I'm
+            on the <Accent>LoopNet team at CoStar Group</Accent>, building scalable data
+            pipelines and full-stack features.
+          </p>
+        </Reveal>
 
-        <p className="text-lg leading-relaxed font-light">
-          Hello! My name is <span className="font-bold text-blue-400">Edgar Patino</span>, a
-          first-gen Latino from NYC, and I recently graduated with honors from{" "}
-          <span className="font-bold text-yellow-400">USC 🎓✌🏽</span>. I started off studying{" "}
-          <span className="font-bold text-blue-400">Business Administration</span>, but my love
-          for the <span className="font-bold text-blue-400">problem-solving</span>{" "}
-          aspect of coding led me to add <span className="font-bold text-blue-400">Computer Science</span>{" "}
-          to my degree. This blend of skills helped me land my first internship as a{" "}
-          <span className="font-bold text-blue-400">full-stack engineer</span> last summer! 💻🔥
-        </p>
+        <Reveal delay={0.05}>
+          <h3 className="mb-3 text-xl font-bold">
+            <span className="text-accent">☀️</span> Outside of Code
+          </h3>
+          <p className="text-lg leading-relaxed text-muted">
+            When I'm not coding, you can catch me hooping with friends, binge-watching TV
+            shows, or <Accent>hunting down must-try restaurants</Accent> from TikTok. I also
+            enjoy watching <Accent>professional wrestling</Accent>, and I'm always up for a
+            conversation about <Accent>basketball, fitness, or the best hidden gems in NYC &amp; LA</Accent>.
+            I value time outdoors — long drives, hiking, or walking around the city — and music
+            is a big part of my life, both <Accent>English and Spanish across all genres</Accent> 🎶.
+          </p>
+        </Reveal>
 
-
-        {/* Divider */}
-        <hr className="border-gray-600 my-6" />
-
-        {/* Outside of Code */}
-        <h3 className="text-2xl font-semibold text-blue-400 mb-4 flex items-center justify-center gap-2">
-          ☀️ Outside of Code
-        </h3>
-        <p className="text-lg leading-relaxed font-light">
-          When I'm not coding, you can catch me hooping with friends,
-          binge-watching TV shows, or <span className="font-semibold text-blue-400">hunting down must-try restaurants</span> from
-          TikTok. I also enjoy watching <span className="font-bold text-blue-400">professional wrestling</span>, and I’m always up for a conversation about{" "}
-          <span className="font-semibold text-blue-400">basketball, fitness, or the best hidden gems in NYC & LA</span>.
-          I value spending time outdoors, whether it's <span className="font-semibold text-blue-400">going for long drives, hiking, or walking around the city</span>.
-          Music is a big part of my life too, and I love listening to both <span className="font-semibold text-blue-400">English and Spanish music of all generes </span> 🎶.
-        </p>
-
-
-        {/* Divider */}
-        <hr className="border-gray-600 my-6" />
-
-        {/* Goals & Future */}
-        <h3 className="text-2xl font-semibold text-green-400 mb-4 flex items-center justify-center gap-2">
-          🌍 Goals & Future
-        </h3>
-        <p className="text-lg leading-relaxed font-light">
-          My goal is to continue growing as a{" "}
-          <span className="font-semibold text-blue-400">
-            full-stack engineer
-          </span>, working on scalable web applications that bridge the gap between{" "}
-          <span className="font-semibold text-blue-400">frontend and backend</span>. 
-          I enjoy architecting solutions that bring ideas to life, and I’m currently expanding my skillset with{" "}
-          <span className="font-semibold text-blue-400">technologies such as Google Cloud and AWS</span> to deepen my 
-          understanding of <span className="font-semibold text-blue-400">cloud infrastructure</span> and deployment strategies.
-          <br /><br />
-          Eventually, I’d love to transition into{" "}
-          <span className="font-bold text-blue-400">a managerial role</span>, possibly pursuing an{" "}
-          <span className="font-bold text-blue-400">MBA</span> while working. Long-term, I want to{" "}
-          <span className="font-bold text-blue-400">give back</span>—whether that’s through mentoring,
-          founding an organization, or even becoming a professor to help{" "}
-          <span className="font-bold text-blue-400">low-income, first-gen students</span> like myself break into tech.
-        </p>
-
-        {/* Divider */}
-        <hr className="border-gray-600 my-6" />
-
-        {/* Call to Action */}
-        <p className="text-lg mt-6">
-          Let’s connect—whether it’s about tech, basketball, or the best food spots!{" "}
-          <span className="font-bold text-blue-400">I’d love to chat.</span> 🚀
-        </p>
-        <a
-          href="mailto:your-email@example.com"
-          className="mt-6 inline-block bg-green-500 text-white px-6 py-3 rounded-lg text-lg font-semibold hover:bg-green-600 transition"
-        >
-          Contact Me
-        </a>
+        <Reveal delay={0.1}>
+          <h3 className="mb-3 text-xl font-bold">
+            <span className="text-accent">🌍</span> Goals &amp; Future
+          </h3>
+          <p className="text-lg leading-relaxed text-muted">
+            My goal is to keep growing as a <Accent>full-stack engineer</Accent>, building
+            scalable web applications that bridge <Accent>frontend and backend</Accent>. I'm
+            currently expanding my skillset with <Accent>Google Cloud and AWS</Accent> to
+            deepen my understanding of cloud infrastructure and deployment. Eventually I'd
+            love to move into <Accent>a leadership role</Accent>, possibly pursuing an{' '}
+            <Accent>MBA</Accent> along the way. Long-term, I want to{' '}
+            <Accent>give back</Accent> — through mentoring and helping low-income, first-gen
+            students like myself break into tech.
+          </p>
+        </Reveal>
       </div>
-    </section>
+    </Section>
   );
 };
 
