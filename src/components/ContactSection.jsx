@@ -36,7 +36,7 @@ const ContactSection = () => {
     if (!endpoint) {
       if (hasRealEmail) {
         const subject = encodeURIComponent(`Portfolio message from ${form.name}`);
-        const body = encodeURIComponent(`${form.message}\n\n— ${form.name} (${form.email})`);
+        const body = encodeURIComponent(`${form.message}\n\n${form.name} (${form.email})`);
         window.location.href = `mailto:${site.email}?subject=${subject}&body=${body}`;
       }
       setStatus('success');
@@ -68,7 +68,7 @@ const ContactSection = () => {
       id="contact"
       eyebrow="Get in touch"
       title="Let's Connect"
-      subtitle="Whether it's about a role, a project, or the best food spots — I'd love to chat."
+      subtitle="Whether it's about a role, a project, or the best food spots, I'd love to chat."
     >
       <div className="mx-auto max-w-xl">
         <Reveal>
@@ -80,7 +80,7 @@ const ContactSection = () => {
               <p className="text-lg font-semibold text-accent">Thanks for reaching out! 🎉</p>
               <p className="mt-2 text-muted">
                 {endpoint
-                  ? "Your message is on its way — I'll get back to you soon."
+                  ? "Your message is on its way. I'll get back to you soon."
                   : 'Your email draft should be open. Looking forward to it!'}
               </p>
             </div>

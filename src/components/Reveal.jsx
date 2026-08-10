@@ -27,7 +27,7 @@ const Reveal = ({ children, delay = 0, y = 24, className = '', as = 'div' }) => 
 };
 
 /**
- * Staggered container — use with <Reveal> children that read `index` via
+ * Staggered container. Use with <Reveal> children that read `index` via
  * their own delay, or wrap motion children. Kept simple: a grid/flex parent
  * can just give incremental delays to each Reveal.
  */

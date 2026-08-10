@@ -68,7 +68,7 @@ async function ogImage() {
       <rect width="1200" height="630" fill="url(#glow)"/>
       <text x="90" y="270" font-family="Inter, sans-serif" font-size="40" fill="#96a0af" font-weight="600">Hi, I'm</text>
       <text x="90" y="360" font-family="Inter, sans-serif" font-size="92" fill="url(#name)" font-weight="800">Edgar Patino</text>
-      <text x="90" y="430" font-family="Inter, sans-serif" font-size="42" fill="#e9edf3" font-weight="600">Software Engineer</text>
+      <text x="90" y="430" font-family="Inter, sans-serif" font-size="42" fill="#e9edf3" font-weight="600">Software Engineer I</text>
       <text x="90" y="500" font-family="monospace" font-size="28" fill="#96a0af">Full-stack · React · Node · Cloud</text>
     </svg>`);
 

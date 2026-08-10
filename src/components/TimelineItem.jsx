@@ -13,7 +13,7 @@ const TimelineItem = ({ item }) => {
         <div className="flex flex-col justify-between gap-1 sm:flex-row sm:items-baseline">
           <h3 className="text-lg font-bold">{role}</h3>
           <span className="font-mono text-xs text-muted">
-            {start} — {end ?? 'Present'}
+            {start} to {end ?? 'Present'}
           </span>
         </div>
         <p className="mt-0.5 font-medium text-accent">{company}</p>
