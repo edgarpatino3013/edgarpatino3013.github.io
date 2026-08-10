@@ -15,7 +15,7 @@
   --border: 222 227 234;
   --text: 17 24 39;
   --text-muted: 90 100 116;
-  --accent: 5 150 105; /* emerald-600 — darker for AA contrast on light bg */
+  --accent: 5 150 105; /* emerald-600, darker for AA contrast on light bg */
   --accent-soft: 16 185 129;
   --glass-bg: 255 255 255;
   --glass-alpha: 0.7;
@@ -28,7 +28,7 @@
   --border: 42 49 61;
   --text: 233 237 243;
   --text-muted: 150 160 175;
-  --accent: 52 211 153; /* emerald-400 neon — used for large text/borders/glows */
+  --accent: 52 211 153; /* emerald-400 neon, used for large text/borders/glows */
   --accent-soft: 16 185 129;
   --glass-bg: 18 22 29;
   --glass-alpha: 0.55;

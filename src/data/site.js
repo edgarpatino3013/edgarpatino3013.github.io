@@ -5,8 +5,8 @@
 // ---------------------------------------------------------------------------
 export const site = {
   name: 'Edgar Patino',
-  role: 'Full-Stack Software Engineer',
-  tagline: 'Full-stack engineer building modern, interactive web applications.',
+  role: 'Software Engineer I',
+  tagline: 'Building reliable full-stack applications, AI developer tooling, and data platforms.',
   location: 'Los Angeles, CA',
 
   email: 'edpatino30@gmail.com',

@@ -16,9 +16,9 @@ const AboutSection = () => {
             <Accent>Business Administration</Accent>, but my love for the{' '}
             <Accent>problem-solving</Accent> aspect of coding led me to add{' '}
             <Accent>Computer Science</Accent> to my degree. That blend of skills helped me
-            launch my career as a <Accent>full-stack software engineer</Accent> — today I'm
-            on the <Accent>LoopNet team at CoStar Group</Accent>, building scalable data
-            pipelines and full-stack features.
+            launch my career as a <Accent>full-stack software engineer</Accent>. Today I'm a{' '}
+            <Accent>Software Engineer I on the LoopNet team at CoStar Group</Accent>,
+            building AI developer tooling, scalable data pipelines, and full-stack features.
           </p>
         </Reveal>
 
@@ -31,8 +31,9 @@ const AboutSection = () => {
             shows, or <Accent>hunting down must-try restaurants</Accent> from TikTok. I also
             enjoy watching <Accent>professional wrestling</Accent>, and I'm always up for a
             conversation about <Accent>basketball, fitness, or the best hidden gems in NYC &amp; LA</Accent>.
-            I value time outdoors — long drives, hiking, or walking around the city — and music
-            is a big part of my life, both <Accent>English and Spanish across all genres</Accent> 🎶.
+            I value time outdoors, whether I'm taking a long drive, hiking, or walking around the
+            city. Music is also a big part of my life, both{' '}
+            <Accent>English and Spanish across all genres</Accent> 🎶.
           </p>
         </Reveal>
 
@@ -46,8 +47,8 @@ const AboutSection = () => {
             currently expanding my skillset with <Accent>Google Cloud and AWS</Accent> to
             deepen my understanding of cloud infrastructure and deployment. Eventually I'd
             love to move into <Accent>a leadership role</Accent>, possibly pursuing an{' '}
-            <Accent>MBA</Accent> along the way. Long-term, I want to{' '}
-            <Accent>give back</Accent> — through mentoring and helping low-income, first-gen
+            <Accent>MBA</Accent> along the way. Long term, I want to{' '}
+            <Accent>give back</Accent> through mentoring and helping low-income, first-gen
             students like myself break into tech.
           </p>
         </Reveal>

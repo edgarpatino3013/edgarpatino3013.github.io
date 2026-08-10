@@ -9,7 +9,7 @@ export const projects = [
     id: 'parkmate',
     title: 'ParkMate',
     description:
-      'A full-stack app to search, compare, and manage U.S. National Parks. Client–server architecture with authenticated users accessing the National Park Service API through RESTful endpoints, backed by a layered controller/service/repository design and Jest-tested frontend.',
+      'A full-stack app to search, compare, and manage U.S. National Parks. Its client and server architecture lets authenticated users access the National Park Service API through RESTful endpoints, backed by a layered controller/service/repository design and Jest-tested frontend.',
     tech: ['React', 'Spring Boot', 'MySQL', 'Jest', 'Docker', 'NPS API'],
     image: null,
     links: {
@@ -20,9 +20,9 @@ export const projects = [
   },
   {
     id: 'prevworks',
-    title: 'PrevWORKS — AI Injury Triage',
+    title: 'PrevWORKS: AI Injury Triage',
     description:
-      'Capstone dual-portal platform with an AI chatbot (Google Gemini + Flask) that classifies queries, retrieves case details, recommends nearby medical services, and geolocates addresses — paired with an employer dashboard featuring 5+ real-time analytics views.',
+      'Capstone dual-portal platform with an AI chatbot (Google Gemini + Flask) that classifies queries, retrieves case details, recommends nearby medical services, and geolocates addresses. An employer dashboard provides 5+ real-time analytics views.',
     tech: ['Google Gemini', 'Flask', 'Python', 'React'],
     image: null,
     links: {

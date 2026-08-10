@@ -11,7 +11,6 @@ export const skills = [
       { name: 'C++', icon: 'cpp' },
       { name: 'C#', icon: 'csharp' },
       { name: 'SQL', icon: 'sql' },
-      { name: 'YAML', icon: 'yaml' },
     ],
   },
   {
@@ -27,11 +26,10 @@ export const skills = [
     category: 'Cloud & Data',
     items: [
       { name: 'AWS', icon: 'aws' },
-      { name: 'Google Cloud', icon: 'gcp' },
-      { name: 'BigQuery', icon: 'bigquery' },
+      { name: 'GCP (BigQuery)', icon: 'gcp' },
+      { name: 'Firebase', icon: 'firebase' },
       { name: 'SQL Server', icon: 'sqlserver' },
       { name: 'MySQL', icon: 'mysql' },
-      { name: 'Firebase', icon: 'firebase' },
     ],
   },
   {
@@ -45,9 +43,6 @@ export const skills = [
       { name: 'Jira', icon: 'jira' },
       { name: 'Figma', icon: 'figma' },
       { name: 'Tableau', icon: 'tableau' },
-      { name: 'Visual Studio', icon: 'visualstudio' },
-      { name: 'Warp', icon: 'warp' },
-      { name: 'Xcode', icon: 'xcode' },
     ],
   },
 ];
